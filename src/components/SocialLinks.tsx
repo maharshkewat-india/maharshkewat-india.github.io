@@ -67,7 +67,12 @@ export function SocialLinks({ compact = false }: { compact?: boolean }) {
   // Compact state: GitHub, LinkedIn, WhatsApp, More
   const visible = platforms.filter((p) => p.name === 'GitHub' || p.name === 'LinkedIn' || p.name === 'WhatsApp');
   return (
-    <div ref={socialMenuRef} className="relative">
+    <div
+      ref={socialMenuRef}
+      className="relative"
+      onMouseEnter={() => setOpen(true)}
+      onMouseLeave={() => setOpen(false)}
+    >
       <div className="flex items-center gap-2">
         {visible.map((platform) => (
           <a
@@ -87,7 +92,7 @@ export function SocialLinks({ compact = false }: { compact?: boolean }) {
           ref={moreButtonRef}
           onClick={() => setOpen((value) => !value)}
           aria-expanded={open}
-          aria-label="More social links"
+          aria-label="Show more social links"
           aria-haspopup="true"
           aria-controls="social-more-popup"
           className="group inline-flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 bg-white/80 text-ink-soft transition hover:border-ink hover:bg-ink hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tealpop"
