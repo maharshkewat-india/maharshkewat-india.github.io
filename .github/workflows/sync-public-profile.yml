@@ -1,0 +1,54 @@
+name: Sync public portfolio data
+
+on:
+  # Runs at 03:00 Asia/Kolkata on the last calendar day of each month.
+  schedule:
+    - cron: '30 21 28-31 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-profile-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check whether today is the last day of the month in India
+        id: last_day
+        run: |
+          if [ "$(TZ=Asia/Kolkata date +%m)" != "$(TZ=Asia/Kolkata date -d tomorrow +%m)" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check out repository
+        if: steps.last_day.outputs.run == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        if: steps.last_day.outputs.run == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync verified public GitHub data
+        if: steps.last_day.outputs.run == 'true' || github.event_name == 'workflow_dispatch'
+        run: npm run sync:public
+
+      - name: Commit changed portfolio data
+        if: steps.last_day.outputs.run == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          if git diff --quiet -- src/data/updates.ts; then
+            echo "No public GitHub changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/updates.ts
+          git commit -m "chore: sync public GitHub portfolio data"
+          git push

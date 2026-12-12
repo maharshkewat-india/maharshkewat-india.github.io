@@ -1,17 +1,16 @@
-// Latest public activity, sourced from GitHub (api.github.com/users/maharshkewat-india)
-// and the certifications/badges already recorded in src/data/certifications.ts.
-// Verified 12 Dec 2026. Dates below are the repos' last-push dates from the GitHub API.
+// This file is generated from the public GitHub API by scripts/sync-public-profile.mjs.
+// It is refreshed automatically at the end of each month. Do not add manual GitHub updates here.
 
 export interface PublicUpdate {
   dateLabel: string;
   title: string;
   detail: string;
-  source: 'GitHub' | 'LinkedIn' | 'Google Cloud' | 'Microsoft Learn';
+  source: 'GitHub';
   url: string;
 }
 
 export const publicStats = {
-  githubRepos: 14,
+  githubRepos: 13,
   githubFollowers: 6,
   certificationsAndBadges: 17,
   virtualSimulations: 4,
@@ -21,42 +20,37 @@ export const publicStats = {
 export const latestUpdates: PublicUpdate[] = [
   {
     dateLabel: 'Dec 2026',
-    title: 'Cybersecurity Projects — updated',
-    detail:
-      'Curated collection of technical projects and hands-on experiments refreshed on GitHub this month.',
+    title: 'cybersecurity-projects — updated',
+    detail: 'A curated list of my technical projects and hands-on experiments.',
     source: 'GitHub',
     url: 'https://github.com/maharshkewat-india/cybersecurity-projects',
   },
   {
     dateLabel: 'Nov 2026',
-    title: 'N-ONE surveillance platform — new push',
-    detail:
-      'AI surveillance & threat-tracking platform (Python, Streamlit, OpenCV, DeepFace) updated with multi-mode operation.',
+    title: 'N-ONE — updated',
+    detail: 'An advanced AI Surveillance & Threat Tracking Platform using Python, Streamlit, and OpenCV. Features multi-mode operation (person tracking, attendance, threat detection) powered by DeepFace for high-accuracy facial recognition, attribute analysis, and anti-spoofing.',
     source: 'GitHub',
     url: 'https://github.com/maharshkewat-india/N-ONE',
   },
   {
     dateLabel: 'Sep 2026',
-    title: 'Cybersecurity Labs & CyberTrace-Nexus',
-    detail:
-      'Hands-on lab writeups repo published, alongside CyberTrace-Nexus — AI-assisted incident reconstruction with chain-of-custody.',
+    title: 'cybersecurity-labs — updated',
+    detail: 'Hands-on cybersecurity lab exercises, writeups, network configurations, and security research notes.',
     source: 'GitHub',
     url: 'https://github.com/maharshkewat-india/cybersecurity-labs',
   },
   {
-    dateLabel: '2026',
-    title: 'Trust and Security with Google Cloud — earned',
-    detail:
-      'New Google Cloud skill badge covering cloud security, IAM, data protection and security frameworks.',
-    source: 'Google Cloud',
-    url: 'https://www.skills.google/public_profiles/31ce1316-fd0f-41c3-9ba7-82ccd8f17237/badges/25273161',
+    dateLabel: 'Sep 2026',
+    title: 'CyberTrace-Nexus — updated',
+    detail: 'AI-Assisted Digital Incident Reconstruction & Evidence Correlation Platform with secure evidence management, chain of custody, and AI-assisted investigation.',
+    source: 'GitHub',
+    url: 'https://github.com/maharshkewat-india/CyberTrace-Nexus',
   },
   {
-    dateLabel: '2026',
-    title: 'Active on LinkedIn — SOC & cloud security',
-    detail:
-      'Sharing progress in network security, incident response and cloud IAM while seeking entry-level Security Analyst / SOC Analyst roles.',
-    source: 'LinkedIn',
-    url: 'https://www.linkedin.com/in/maharsh-kewat01/',
-  },
+    dateLabel: 'Jul 2026',
+    title: 'SENTINEL-AI — updated',
+    detail: 'AI Powered Smart Surveillance Platform | YOLO26 | FastAPI | React | Docker | PostgreSQL | Real-time Detection & Emergency Alerts',
+    source: 'GitHub',
+    url: 'https://github.com/maharshkewat-india/SENTINEL-AI',
+  }
 ];
