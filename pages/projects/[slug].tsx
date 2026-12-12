@@ -39,10 +39,10 @@ const ProjectPage: NextPage<ProjectPageProps> = ({ project }) => {
         <link rel="canonical" href={`${resume.contact.portfolio}/projects/${project.slug}`} />
       </Head>
       <Navbar />
-      <main className="bg-[#0B1018] pt-24">
+      <main className="bg-paper pt-24">
         <section className="py-20 sm:py-28">
           <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-            <Link href="/#projects" className="mb-8 inline-block text-sm font-semibold text-cyan-200 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300">
+            <Link href="/?slide=projects" className="focus-ring mb-8 inline-block text-sm font-bold text-tealpop hover:text-coral">
               &larr; Back to All Projects
             </Link>
 
@@ -53,24 +53,24 @@ const ProjectPage: NextPage<ProjectPageProps> = ({ project }) => {
               headingLevel="h1"
             />
 
-            <div className="mt-12 rounded-xl border border-white/10 bg-white/[0.025] p-6 sm:p-8">
-              <h3 className="font-mono text-sm font-semibold uppercase tracking-[0.1em] text-cyan-300">
+            <div className="mt-12 rounded-3xl border border-ink/10 bg-white/90 p-6 shadow-card sm:p-8">
+              <h3 className="font-mono text-sm font-bold uppercase tracking-[0.1em] text-tealpop">
                 Key Features & Highlights
               </h3>
-              <ul className="mt-5 list-disc space-y-3 pl-5 text-slate-300">
+              <ul className="mt-5 list-disc space-y-3 pl-5 text-ink-soft marker:text-coral">
                 {project.highlights.map((highlight) => (
                   <li key={highlight}>{highlight}</li>
                 ))}
               </ul>
             </div>
 
-            <div className="mt-8 rounded-xl border border-white/10 bg-white/[0.025] p-6 sm:p-8">
-              <h3 className="font-mono text-sm font-semibold uppercase tracking-[0.1em] text-cyan-300">
+            <div className="mt-8 rounded-3xl border border-ink/10 bg-white/90 p-6 shadow-card sm:p-8">
+              <h3 className="font-mono text-sm font-bold uppercase tracking-[0.1em] text-tealpop">
                 Technologies Used
               </h3>
               <div className="mt-5 flex flex-wrap gap-3">
                 {project.technologies.map((tech) => (
-                  <span key={tech} className="rounded-md border border-white/10 bg-black/20 px-3 py-1.5 text-sm text-slate-200">
+                  <span key={tech} className="rounded-full border border-ink/15 bg-paper px-3 py-1.5 text-sm font-semibold text-ink">
                     {tech}
                   </span>
                 ))}
@@ -78,7 +78,7 @@ const ProjectPage: NextPage<ProjectPageProps> = ({ project }) => {
             </div>
 
             <div className="mt-12 flex justify-center">
-              <a href={project.github} target="_blank" rel="noopener noreferrer" className="rounded-md bg-cyan-300 px-6 py-3 text-base font-bold text-[#061018] transition hover:bg-cyan-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-100 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1018]">
+              <a href={project.github} target="_blank" rel="noopener noreferrer" className="focus-ring rounded-full bg-ink px-6 py-3 text-base font-bold text-white shadow-card transition hover:-translate-y-0.5 hover:bg-coral">
                 View on GitHub ↗
               </a>
             </div>

@@ -1,8 +1,9 @@
-// This is placeholder data. Replace with your actual personal information.
+// Public profile data — synced from LinkedIn (linkedin.com/in/maharsh-kewat01)
+// and GitHub (github.com/maharshkewat-india), verified Dec 2026.
 export const profile = {
   name: 'Maharsh Kewat',
   headline: 'Cybersecurity Student & SOC Analyst Candidate, passionate about defensive security and building secure systems.',
-  description: 'I am a B.Tech CSE (Cyber Security) student developing practical foundations in network security, incident response, identity and access management, cloud security and AI-enabled systems. This portfolio documents learning, training and project work—not professional SOC employment.',
+  description: 'B.Tech CSE (Cyber Security) student at AKS University, Satna — building practical skills in network security, incident response, digital forensics, cloud security and IAM through projects, labs and virtual experience programs.',
   location: 'Satna, Madhya Pradesh',
   email: 'maharshk215@gmail.com',
   whatsapp: '9685920827', // Use your number without country code

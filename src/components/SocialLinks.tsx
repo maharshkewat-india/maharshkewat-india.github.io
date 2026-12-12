@@ -51,12 +51,12 @@ export function SocialLinks({ compact = false }: { compact?: boolean }) {
           <a
             key={platform.name}
             href={platform.href}
-            className="group inline-flex items-center gap-2 rounded-md text-slate-400 transition hover:text-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#06080d]"
+            className="group inline-flex items-center gap-2 rounded-md text-ink-soft transition hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tealpop focus-visible:ring-offset-2 focus-visible:ring-offset-paper"
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Visit Maharsh Kewat on ${platform.name}`}
           >
-            <platform.icon className="h-6 w-6 fill-slate-400 transition group-hover:fill-slate-300" />
+            <platform.icon className="h-6 w-6 fill-ink-soft transition group-hover:fill-coral" />
             <span className="text-sm font-medium">{platform.name}</span>
           </a>
         ))}
@@ -73,7 +73,7 @@ export function SocialLinks({ compact = false }: { compact?: boolean }) {
           <a
             key={platform.name}
             href={platform.href}
-            className="group inline-flex h-9 w-9 items-center justify-center rounded-full border border-cyan-300/20 bg-[#080d15]/80 text-slate-400 transition hover:border-cyan-300/60 hover:text-cyan-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+            className="group inline-flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 bg-white/80 text-ink-soft transition hover:border-ink hover:bg-ink hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tealpop"
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Visit Maharsh Kewat on ${platform.name}`}
@@ -90,7 +90,7 @@ export function SocialLinks({ compact = false }: { compact?: boolean }) {
           aria-label="More social links"
           aria-haspopup="true"
           aria-controls="social-more-popup"
-          className="group inline-flex h-9 w-9 items-center justify-center rounded-full border border-cyan-300/20 bg-[#080d15]/80 text-slate-400 transition hover:border-cyan-300/60 hover:text-cyan-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+          className="group inline-flex h-9 w-9 items-center justify-center rounded-full border border-ink/15 bg-white/80 text-ink-soft transition hover:border-ink hover:bg-ink hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tealpop"
         >
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" className="h-4 w-4">
             <circle cx="5" cy="12" r="1.6" />
@@ -110,7 +110,7 @@ export function SocialLinks({ compact = false }: { compact?: boolean }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -8, scale: 0.98 }}
             transition={{ duration: 0.15 }}
-            className="absolute right-0 top-full z-50 mt-2 grid w-[280px] grid-cols-3 gap-2 rounded-xl border border-cyan-300/20 bg-[#080d15]/98 p-3 shadow-2xl shadow-cyan-300/10 backdrop-blur-xl"
+            className="absolute right-0 top-full z-50 mt-2 grid w-[280px] grid-cols-3 gap-2 rounded-2xl border border-ink/10 bg-white p-3 shadow-card backdrop-blur-xl"
           >
             {platforms.map((platform) => (
               <a
@@ -118,7 +118,7 @@ export function SocialLinks({ compact = false }: { compact?: boolean }) {
                 href={platform.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex flex-col items-center gap-1.5 rounded-lg px-2 py-2.5 text-slate-400 transition hover:bg-cyan-300/10 hover:text-cyan-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+                className="group inline-flex flex-col items-center gap-1.5 rounded-lg px-2 py-2.5 text-ink-soft transition hover:bg-coral/10 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tealpop"
                 aria-label={`Visit Maharsh Kewat on ${platform.name}`}
               >
                 <platform.icon className="h-4 w-4 fill-current" />

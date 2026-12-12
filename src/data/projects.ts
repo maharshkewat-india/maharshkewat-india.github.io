@@ -35,6 +35,21 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: 'cyber-trace-nexus',
+    title: 'CyberTrace-Nexus',
+    category: 'Cybersecurity',
+    description:
+      'AI-assisted digital incident reconstruction & evidence correlation platform with secure evidence management, chain of custody, and AI-assisted investigation.',
+    technologies: ['Python', 'Digital Forensics', 'Chain of Custody', 'AI-assisted Investigation'],
+    highlights: [
+      'Secure evidence management with full chain-of-custody tracking',
+      'AI-assisted incident reconstruction and evidence correlation',
+      'Actively developed on GitHub (pushed Sep 2026)',
+    ],
+    github: 'https://github.com/maharshkewat-india/CyberTrace-Nexus',
+    featured: true,
+  },
+  {
     slug: 'lsb-steganography-app',
     title: 'LSB Steganography App',
     category: 'Cybersecurity',
@@ -76,7 +91,7 @@ export const projects: Project[] = [
       'Repository-described attendance mode',
       'Repository-described threat-detection mode',
     ],
-    github: 'https://github.com/maharshkewat-india/N-ONE-No-One-Escapes',
+    github: 'https://github.com/maharshkewat-india/N-ONE',
     featured: true,
   },
   {

@@ -291,7 +291,7 @@ export const resume: ResumeData = {
         'Attendance mode',
         'Threat-detection mode',
       ],
-      github: 'https://github.com/maharshkewat-india/N-ONE-No-One-Escapes',
+      github: 'https://github.com/maharshkewat-india/N-ONE',
     },
     {
       title: 'J.P. Morgan Quantitative Research',
